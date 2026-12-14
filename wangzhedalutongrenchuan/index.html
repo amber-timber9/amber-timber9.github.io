@@ -1,0 +1,991 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>王者大陆同人传草丛骑貂蝉_西游同人战术解析_草丛潜行玩法攻略</title>
+<meta name="description" content="王者大陆同人传草丛骑貂蝉专题，收录同人短篇、草丛潜行战术解析与角色关系谱，提供剧情考据、对局技巧与玩家投稿。">
+<meta name="keywords" content="王者大陆同人传草丛骑貂蝉,同人小说,草丛潜行,战术解析">
+<meta name="author" content="草丛骑貂蝉编委会">
+<meta property="og:title" content="王者大陆同人传草丛骑貂蝉_同人战术与玩法专题">
+<meta property="og:description" content="以草丛潜行为线索的同人叙事专题，解析貂蝉在草丛视野机制下的战术价值与故事延伸。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#4b2f7a;
+  --brand-2:#7d4bd0;
+  --brand-3:#b48cf5;
+  --accent:#e0699a;
+  --ink:#1f1b2e;
+  --ink-2:#4a4560;
+  --line:#e2dcf0;
+  --bg:#f7f5fc;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(75,47,122,.12);
+  --radius:18px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.02em}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.2em}
+.clearfix::after{content:"";display:table;clear:both}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.2rem;z-index:999;
+  border-radius:0 0 10px 0;
+}
+.skip:focus{left:0}
+
+/* ---------- Header ---------- */
+.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,245,252,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;justify-content:space-between;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(1rem,1.5vw,1.18rem);
+  color:var(--brand);letter-spacing:.02em;white-space:nowrap;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(75,47,122,.28);
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);color:var(--brand);
+  border-radius:12px;padding:.45rem .7rem;font-size:1.05rem;cursor:pointer;
+}
+.nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:#efe9fb;color:var(--brand)}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(120% 140% at 12% 0%,#5b3a94 0%,#3a2563 55%,#251a41 100%);
+  color:#f4f0ff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(45% 60% at 88% 22%,rgba(224,105,154,.35),transparent 70%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  max-width:1200px;margin:0 auto;padding:clamp(2.4rem,6vw,5rem) 1.1rem clamp(2rem,5vw,4.2rem);
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,3rem);align-items:center;
+}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--brand-3);border:1px solid rgba(180,140,245,.45);
+  padding:.25rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.6vw,3.1rem);font-weight:900;margin-bottom:.9rem;
+  text-shadow:0 2px 24px rgba(0,0,0,.25);
+}
+.hero h1 em{font-style:normal;color:var(--brand-3)}
+.hero-lead{font-size:clamp(.98rem,1.3vw,1.1rem);color:#dcd4f5;max-width:48ch}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.pill{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);
+  padding:.4rem .9rem;border-radius:999px;font-size:.85rem;color:#efe9ff;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  border:0;border-radius:12px;padding:.8rem 1.4rem;font-size:.95rem;font-weight:700;
+  font-family:inherit;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--brand-2));color:#fff;box-shadow:0 10px 26px rgba(224,105,154,.35)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(224,105,154,.42)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-3px)}
+.hero-figure{
+  border-radius:24px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.38);
+  border:1px solid rgba(255,255,255,.16);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-caption{padding:.7rem 1rem;font-size:.84rem;color:#cfc5ec;background:rgba(255,255,255,.06)}
+
+/* ---------- Sections ---------- */
+main{display:block}
+.section{max-width:1200px;margin:0 auto;padding:clamp(2.2rem,5vw,4rem) 1.1rem}
+.section-head{max-width:720px;margin-bottom:1.8rem}
+.section-head .tag{
+  display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.18em;
+  color:var(--brand-2);margin-bottom:.5rem;
+}
+.section h2{font-size:clamp(1.35rem,2.6vw,2rem);font-weight:800}
+.section h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:4px;margin-top:.7rem;
+  background:linear-gradient(90deg,var(--brand-2),var(--accent));
+}
+.section-desc{color:var(--ink-2)}
+
+/* stats band */
+.stats{
+  background:linear-gradient(120deg,#f0ebfb,#eaf3fb);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.stats-grid{
+  max-width:1200px;margin:0 auto;padding:clamp(1.6rem,3.5vw,2.6rem) 1.1rem;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.2rem);color:var(--brand);font-weight:900;line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+
+/* grid cards */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 8px rgba(75,47,122,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card h3{font-size:1.05rem;color:var(--brand);margin-bottom:.5rem}
+.card p{font-size:.92rem;color:var(--ink-2);margin-bottom:.8rem}
+.card .num{
+  font-size:.78rem;font-weight:800;color:#fff;background:var(--brand-2);
+  width:26px;height:26px;border-radius:8px;display:grid;place-items:center;margin-bottom:.7rem;
+}
+
+/* article blocks */
+.article-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:box-shadow .25s,transform .25s;
+}
+.article:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.article .kicker{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.1em}
+.article h3{font-size:1.1rem;margin:.5rem 0 .6rem}
+.article p{font-size:.93rem;color:var(--ink-2)}
+.article-foot{display:flex;align-items:center;justify-content:space-between;gap:.8rem;margin-top:.9rem;flex-wrap:wrap}
+.link-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;
+  font-size:.82rem;font-weight:700;color:var(--brand);cursor:pointer;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.link-btn:hover{background:#efe9fb;border-color:var(--brand-3);color:var(--brand)}
+.link-btn.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.like-btn{display:inline-flex;align-items:center;gap:.35rem}
+.like-btn .heart{font-size:.95rem}
+
+/* filter + search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;
+}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.75rem 1rem .75rem 2.4rem;border-radius:12px;border:1px solid var(--line);
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(125,75,208,.15)}
+.search-box::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-52%);
+  font-size:1.1rem;color:var(--brand-3);
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.38rem .95rem;
+  font-size:.85rem;font-weight:600;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-2);
+  background:#fff;border:1px dashed var(--brand-3);border-radius:var(--radius);
+}
+.empty-tip.show{display:block}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);display:grid;gap:1.4rem}
+.tl-item{position:relative}
+.tl-item::before{
+  content:"";position:absolute;left:-2.12rem;top:.5rem;width:14px;height:14px;border-radius:50%;
+  background:var(--brand-2);box-shadow:0 0 0 4px #efe9fb;
+}
+.tl-item h3{font-size:1rem;margin-bottom:.25rem;color:var(--brand)}
+.tl-item p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* character cards */
+.chars{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.char{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s;
+}
+.char:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.char img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.char-body{padding:1.05rem 1.2rem 1.3rem}
+.char h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--brand)}
+.char .role{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.08em}
+.char p{font-size:.9rem;color:var(--ink-2);margin:.55rem 0 0}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--brand-2);font-weight:700;transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.92rem}
+.faq-a p{padding:0 1.15rem 1rem;margin:0}
+.faq-item.open .faq-a{max-height:420px}
+
+/* quote / cta */
+.cta{
+  background:linear-gradient(135deg,#3a2563,#5b3a94 60%,#7d4bd0);
+  color:#f3eeff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#d8cff2}
+.cta .btn-ghost{border-color:rgba(255,255,255,.4)}
+.cta-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem}
+.cta-stat{background:rgba(255,255,255,.1);border-radius:14px;padding:.9rem 1rem;border:1px solid rgba(255,255,255,.14)}
+.cta-stat b{display:block;font-size:1.35rem;color:#fff;line-height:1.2}
+.cta-stat span{font-size:.82rem;color:#cfc5ec}
+
+/* footer */
+.site-foot{background:#221a37;color:#c9c0e2;margin-top:2rem}
+.foot-inner{
+  max-width:1200px;margin:0 auto;padding:clamp(2rem,4vw,3rem) 1.1rem 1.4rem;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem;
+}
+.site-foot h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-foot ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.site-foot a{color:#c9c0e2;font-size:.9rem}
+.site-foot a:hover{color:var(--brand-3)}
+.foot-brand p{font-size:.9rem;color:#a99fc4;max-width:34ch}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);max-width:1200px;margin:0 auto;
+  padding:1rem 1.1rem 2rem;font-size:.82rem;color:#8d83a8;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+
+/* modal + toast + top */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(31,27,46,.6);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:200;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.4);max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand);margin-bottom:.6rem}
+.modal p{font-size:.93rem;color:var(--ink-2)}
+.modal .close{
+  float:right;background:#f0ebfb;border:0;border-radius:50%;width:34px;height:34px;
+  cursor:pointer;font-size:1.05rem;color:var(--brand);font-family:inherit;
+}
+.modal .close:hover{background:#e2d8fa}
+.modal label{display:block;font-size:.85rem;font-weight:700;margin:.7rem 0 .3rem;color:var(--ink)}
+.modal input,.modal textarea{
+  width:100%;padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.92rem;color:var(--ink);
+}
+.modal textarea{min-height:96px;resize:vertical}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(125,75,208,.15)}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.32);opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.15rem;
+  box-shadow:0 10px 24px rgba(75,47,122,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:150;font-family:inherit;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-4px);background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .chars{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;text-align:left}
+  .hero-figure{order:-1}
+  .cta{grid-template-columns:1fr}
+  .foot-inner{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:820px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(75,47,122,.12);
+    display:none;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;padding:.6rem .8rem;gap:.15rem}
+  .nav a{padding:.7rem .9rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .article-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:600px){
+  body{font-size:15px}
+  .grid-2,.grid-3,.grid-4,.chars{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:.7rem}
+  .foot-inner{grid-template-columns:1fr}
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .btn{justify-content:center}
+  .cta-stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到正文</a>
+
+<header class="site-head">
+  <div class="head-inner">
+    <a class="logo" href="#top" aria-label="王者大陆同人传草丛骑貂蝉 首页">
+      <span class="logo-mark" aria-hidden="true">草骑</span>
+      <span>王者大陆同人传草丛骑貂蝉</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="页内导航">
+      <ul>
+        <li><a href="#intro">专题缘起</a></li>
+        <li><a href="#stories">同人短篇</a></li>
+        <li><a href="#tactics">战术解析</a></li>
+        <li><a href="#chars">人物谱</a></li>
+        <li><a href="#timeline">时间线</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow">草丛叙事 · 潜行美学</span>
+        <h1>王者大陆同人传草丛骑貂蝉：<em>草丛视野里的另一场演出</em></h1>
+        <p class="hero-lead">以“草丛骑貂蝉”为核心线索，收录同人短篇、对局战术拆解与角色关系考据。我们把草丛当作舞台幕布，把潜行当作叙事节奏，讲述一位舞者在视野盲区中完成逆转的故事。</p>
+        <div class="hero-meta">
+          <span class="pill">同人短篇 12 篇</span>
+          <span class="pill">战术笔记 8 讲</span>
+          <span class="pill">人物关系 6 组</span>
+          <span class="pill">更新于 2026 年 12 月</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">进入同人短篇</a>
+          <button class="btn btn-ghost" id="openSubmit">我要投稿</button>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519074069444-1ba4fff66d16?auto=format&fit=crop&w=900&q=70" alt="夜色草丛中的舞者身影，隐喻王者大陆同人传草丛骑貂蝉的潜行场景" loading="eager">
+        <figcaption class="hero-caption">草丛边缘的灯光与人影，构成本专题的叙事母题。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="专题数据概览">
+    <div class="stats-grid">
+      <div class="stat"><b>12</b><span>已上线同人短篇</span></div>
+      <div class="stat"><b>8</b><span>草丛潜行战术笔记</span></div>
+      <div class="stat"><b>2.6万</b><span>累计阅读人次</span></div>
+      <div class="stat"><b>1,480</b><span>读者点赞推荐</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="intro">
+    <div class="section-head">
+      <span class="tag">ABOUT THE THEME</span>
+      <h2>专题缘起：为什么是草丛与貂蝉</h2>
+      <p class="section-desc">“草丛骑貂蝉”并不是一句玩笑，而是一种被玩家反复验证的叙事结构：草丛提供遮蔽，貂蝉提供节奏。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <span class="num">01</span>
+        <h3>视野即叙事张力</h3>
+        <p>草丛在对抗里意味着信息差，在故事里意味着悬念。读者与对手同时失去一部分视野，故事被迫在猜测中推进，这正是王者大陆同人传草丛骑貂蝉最迷人的地方。</p>
+      </article>
+      <article class="card">
+        <span class="num">02</span>
+        <h3>舞者的节奏感</h3>
+        <p>貂蝉的技能循环有起有落，落点判断与位移时机构成天然的段落结构。我们把这些节奏翻译成文字节拍，让每一篇同人都有清晰的“进—停—转身”。</p>
+      </article>
+      <article class="card">
+        <span class="num">03</span>
+        <h3>游戏与文字的交叉验证</h3>
+        <p>本专题所有情节细节均与草丛潜行机制互相呼应：何时现身、何时隐没、如何借地形切割战场，都能在战术笔记里找到对应说明。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="stories" style="padding-top:0">
+    <div class="section-head">
+      <span class="tag">STORY COLLECTION</span>
+      <h2>同人短篇：草丛里的三分钟独奏</h2>
+      <p class="section-desc">可按题材筛选，也可直接搜索标题或关键词。每篇均为独立小故事，推荐从《雾生》读起。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <input type="search" id="storySearch" placeholder="搜索短篇标题、人物或场景，如：草丛、逆转" aria-label="搜索同人短篇">
+      </div>
+      <div class="chips" id="storyChips" role="group" aria-label="题材筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="潜行">潜行</button>
+        <button class="chip" data-filter="对决">对决</button>
+        <button class="chip" data-filter="日常">日常</button>
+        <button class="chip" data-filter="群像">群像</button>
+      </div>
+    </div>
+
+    <div class="article-grid" id="storyList">
+      <article class="article" data-cat="潜行" data-tags="雾生 草丛 视野 潜行">
+        <span class="kicker">潜行 · 短篇</span>
+        <h3>雾生</h3>
+        <p>河谷的雾在午夜漫开，草丛的轮廓像一页被水浸过的剧本。舞者贴着草叶移动，每一步都算好了被看见的时机。她说，草丛不是藏身之处，是让对手先动的那句话。</p>
+        <div class="article-foot">
+          <button class="link-btn like-btn" data-like="0"><span class="heart">♥</span> 点赞 <span class="like-count">128</span></button>
+          <button class="link-btn fav-btn" data-fav="0" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="article" data-cat="对决" data-tags="草叶 逆转 对决 貂蝉">
+        <span class="kicker">对决 · 短篇</span>
+        <h3>草叶间的第三次呼吸</h3>
+        <p>对面连招的间隙只有半秒。刀光在草尖上停了一停，她借着这一次停顿侧身切入。第三次呼吸之后，草丛重新合拢，像什么也没有发生过，只剩下散落的铃音。</p>
+        <div class="article-foot">
+          <button class="link-btn like-btn" data-like="0"><span class="heart">♥</span> 点赞 <span class="like-count">96</span></button>
+          <button class="link-btn fav-btn" data-fav="0" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="article" data-cat="日常" data-tags="铃音 日常 夜风 貂蝉">
+        <span class="kicker">日常 · 短篇</span>
+        <h3>铃音收在草根下</h3>
+        <p>没有敌人，没有号角。她只是坐在草丛边缘，把脚踝的铃铛一颗颗摘下来，放进草根的阴影里。夜风替她数着节拍，这是王者大陆同人传草丛骑貂蝉系列里最安静的一篇。</p>
+        <div class="article-foot">
+          <button class="link-btn like-btn" data-like="0"><span class="heart">♥</span> 点赞 <span class="like-count">74</span></button>
+          <button class="link-btn fav-btn" data-fav="0" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="article" data-cat="群像" data-tags="河湾 群像 草丛 伏击">
+        <span class="kicker">群像 · 短篇</span>
+        <h3>河湾的伏击课</h3>
+        <p>三个人蹲在同一片草丛，呼吸被压成同一种频率。谁先动谁就输，谁忍住谁就赢。少年问：这样躲着，是不是不光荣？她笑了笑说，光荣是结束后才有的词。</p>
+        <div class="article-foot">
+          <button class="link-btn like-btn" data-like="0"><span class="heart">♥</span> 点赞 <span class="like-count">61</span></button>
+          <button class="link-btn fav-btn" data-fav="0" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="article" data-cat="对决" data-tags="月影 对决 草丛 位移">
+        <span class="kicker">对决 · 短篇</span>
+        <h3>月影三转</h3>
+        <p>草丛只够遮住半步距离，她偏要在这半步里转三次。第一次躲避，第二次试探，第三次是邀请。对手果然跟了进来，然后被草外的队友拦在了光里。</p>
+        <div class="article-foot">
+          <button class="link-btn like-btn" data-like="0"><span class="heart">♥</span> 点赞 <span class="like-count">83</span></button>
+          <button class="link-btn fav-btn" data-fav="0" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="article" data-cat="潜行" data-tags="渡口 潜行 草丛 侦察">
+        <span class="kicker">潜行 · 短篇</span>
+        <h3>渡口的第十七片草</h3>
+        <p>她数着草叶走过去，第十七片的位置正好能看见渡口又不必被看见。王者大陆同人传草丛骑貂蝉的潜行美学，在渡口的湿地上显得格外清楚——隐蔽是一种计算，不是运气。</p>
+        <div class="article-foot">
+          <button class="link-btn like-btn" data-like="0"><span class="heart">♥</span> 点赞 <span class="like-count">55</span></button>
+          <button class="link-btn fav-btn" data-fav="0" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+    </div>
+    <div class="empty-tip" id="emptyTip">没有找到匹配的短篇，试试“草丛”“逆转”或切换到“全部”。</div>
+  </section>
+
+  <section class="section" id="tactics" style="padding-top:0">
+    <div class="section-head">
+      <span class="tag">TACTICS NOTES</span>
+      <h2>草丛潜行战术解析：把视野盲区变成舞台</h2>
+      <p class="section-desc">同人写得好不好，先看战术立不立得住。以下八条是我们在对局与文本之间反复校验的结论。</p>
+    </div>
+    <div class="grid grid-4">
+      <div class="card">
+        <h3>进退节奏</h3>
+        <p>草丛的进出要错开对手技能的前摇，先出草逼位，再回草断线，形成“看得见却打不到”的循环。</p>
+      </div>
+      <div class="card">
+        <h3>地形裁剪</h3>
+        <p>利用墙体与草带把战场切成两段，让对手只能从一个方向靠近，位移技能的落点因此变得可预测。</p>
+      </div>
+      <div class="card">
+        <h3>信息差交换</h3>
+        <p>草丛的价值不是隐身，而是让对手付出探草成本。一次假探草，往往能换来队友的半分钟时间。</p>
+      </div>
+      <div class="card">
+        <h3>连招收尾</h3>
+        <p>留一段位移做收尾，比把技能全交出去更安全。草丛里的最后一跳，应该落在自己人能看到的地方。</p>
+      </div>
+      <div class="card">
+        <h3>视野残留</h3>
+        <p>进入草丛后视野并不会立刻消失，这一步时间差常被忽略，却决定了对手的第一反应是压上还是后撤。</p>
+      </div>
+      <div class="card">
+        <h3>双人协同</h3>
+        <p>一人探草一人绕后，把草丛当作双人镜头的切换点，前后场同时施压，对手的注意力被拆成两半。</p>
+      </div>
+      <div class="card">
+        <h3>残血诱敌</h3>
+        <p>血量是最有说服力的诱饵。残血贴草，往往比满血进攻更容易把对手引到预设位置。</p>
+      </div>
+      <div class="card">
+        <h3>退场路线</h3>
+        <p>打之前先想怎么走。草丛战术的成败，一半取决于你有没有提前规划好离开的那片草。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="chars" style="padding-top:0">
+    <div class="section-head">
+      <span class="tag">CHARACTER FILES</span>
+      <h2>人物谱：谁在草丛里，谁在草丛外</h2>
+      <p class="section-desc">本专题出场人物与他们的功能定位，写作时可直接按此设定展开。</p>
+    </div>
+    <div class="chars">
+      <article class="char">
+        <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=700&q=70" alt="舞者剪影，对应草丛骑貂蝉专题中的主角形象" loading="lazy">
+        <div class="char-body">
+          <span class="role">主角 · 舞者</span>
+          <h3>貂蝉</h3>
+          <p>她的强项不是爆发，而是把对手的节奏打乱。草丛给了她“迟一拍出现”的权利，于是她的每次登场都像一次故意迟到的演出。</p>
+        </div>
+      </article>
+      <article class="char">
+        <img src="https://images.unsplash.com/photo-1474843148229-31623395b3ee?auto=format&fit=crop&w=700&q=70" alt="河岸草丛与石头，对应潜行路线上的地形障碍" loading="lazy">
+        <div class="char-body">
+          <span class="role">对手 · 重装</span>
+          <h3>河湾守卫</h3>
+          <p>重装型角色，探草必先举盾。他的存在让草丛战术必须更聪明：硬碰硬吃亏，就要靠假动作逼他先动。</p>
+        </div>
+      </article>
+      <article class="char">
+        <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=700&q=70" alt="星空下的开阔地，对应战术视野与信息差主题" loading="lazy">
+        <div class="char-body">
+          <span class="role">队友 · 视野位</span>
+          <h3>观星者</h3>
+          <p>负责在草外提供信息，让草丛里的舞者不必孤身试探。他的台词总是很短，却决定了整场戏的开场时机。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="timeline" style="padding-top:0">
+    <div class="section-head">
+      <span class="tag">TIMELINE</span>
+      <h2>专题时间线：从一条评论到一部合集</h2>
+      <p class="section-desc">记录了“王者大陆同人传草丛骑貂蝉”这一系列如何一步步成形。</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <h3>2026 年 3 月 · 一句评论</h3>
+        <p>读者在讨论区留言“草丛里骑貂蝉能不能赢”，由此引出对草丛潜行节奏的第一轮讨论，后来成为本专题的名字。</p>
+      </div>
+      <div class="tl-item">
+        <h3>2026 年 5 月 · 战术笔记</h3>
+        <p>整理出八条草丛潜行原则，把对局中的视野残留与进退时机写成可复用的文字结构。</p>
+      </div>
+      <div class="tl-item">
+        <h3>2026 年 8 月 · 首批同人</h3>
+        <p>《雾生》与《草叶间的第三次呼吸》上线，确定了“三分钟一个场景”的短篇规格。</p>
+      </div>
+      <div class="tl-item">
+        <h3>2026 年 10 月 · 人物设定</h3>
+        <p>补齐舞者、重装、视野位三类角色，让同一片草丛能承载不同的故事视角。</p>
+      </div>
+      <div class="tl-item">
+        <h3>2026 年 12 月 · 合集整理</h3>
+        <p>完成十二篇合集与检索筛选功能，读者可以按题材与关键词快速找到想读的场景。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="padding-top:0">
+    <div class="section-head">
+      <span class="tag">FAQ</span>
+      <h2>常见问题</h2>
+      <p class="section-desc">关于阅读、投稿与设定一致性，这里集中回答。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">“草丛骑貂蝉”是本专题的固定说法吗？</button>
+        <div class="faq-a"><p>是。它概括了本专题的核心设定：以草丛潜行为叙事线索，围绕貂蝉的舞者节奏展开同人故事与战术解析。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">同人故事需要严格贴合游戏数值吗？</button>
+        <div class="faq-a"><p>不要求逐项贴合数值，但关键节奏要经得起推敲。我们更看重“什么时候现身、为什么是这片草”这类判断，而不是伤害数字。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">投稿有字数与题材限制吗？</button>
+        <div class="faq-a"><p>建议单篇 800 至 1500 字，题材为潜行、对决、日常、群像四类。涉及角色设定的改动请在投稿说明里注明。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">页面上的筛选与搜索怎么使用？</button>
+        <div class="faq-a"><p>在“同人短篇”区域输入标题、人物或场景关键词即可实时筛选，也可以点击题材标签组合过滤，无结果时会有提示。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">后续还会更新战术笔记吗？</button>
+        <div class="faq-a"><p>会。下一批内容将围绕草丛边缘的落点判断与残血诱敌路线展开，预计在下一季度补充。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="cta">
+      <div>
+        <h2>把你的草丛故事留在这里</h2>
+        <p>如果你也写过草丛里的那三分钟，欢迎提交稿件。我们会核对设定与节奏，通过后编入王者大陆同人传草丛骑貂蝉合集，并保留你的署名与创作说明。</p>
+        <div style="margin-top:1.2rem;display:flex;gap:.8rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="openSubmit2">提交同人稿件</button>
+          <button class="btn btn-ghost" id="openAuthor">了解编委会</button>
+        </div>
+      </div>
+      <div class="cta-stats">
+        <div class="cta-stat"><b>12</b><span>在架短篇</span></div>
+        <div class="cta-stat"><b>4</b><span>题材分类</span></div>
+        <div class="cta-stat"><b>8</b><span>战术条目</span></div>
+        <div class="cta-stat"><b>3</b><span>核心角色</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <h4>王者大陆同人传草丛骑貂蝉</h4>
+      <p>以草丛潜行为线索的同人叙事专题，提供短篇合集、战术解析与人物设定，欢迎读者与写作者共同完善。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#intro">专题缘起</a></li>
+        <li><a href="#stories">同人短篇</a></li>
+        <li><a href="#tactics">战术解析</a></li>
+        <li><a href="#chars">人物谱</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>内容分类</h4>
+      <ul>
+        <li><a href="#stories">潜行题材</a></li>
+        <li><a href="#stories">对决题材</a></li>
+        <li><a href="#timeline">专题时间线</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>参与方式</h4>
+      <ul>
+        <li><button class="link-btn" id="footSubmit" style="background:none;border:0;padding:0;color:#c9c0e2">同人投稿入口</button></li>
+        <li><button class="link-btn" id="copyLink" style="background:none;border:0;padding:0;color:#c9c0e2">复制本页链接</button></li>
+        <li><button class="link-btn" id="footReport" style="background:none;border:0;padding:0;color:#c9c0e2">内容反馈</button></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 王者大陆同人传草丛骑貂蝉 · 同人创作与战术分享</span>
+    <span>内容为同人设定，与任何官方作品无关</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal" id="modalBox">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"王者大陆同人传草丛骑貂蝉",
+  "url":"https://example.com/caocong-qidiaocan",
+  "description":"王者大陆同人传草丛骑貂蝉专题，收录同人短篇、草丛潜行战术解析与人物设定。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/caocong-qidiaocan?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"“草丛骑貂蝉”是本专题的固定说法吗？","acceptedAnswer":{"@type":"Answer","text":"是。它概括了本专题的核心设定：以草丛潜行为叙事线索，围绕貂蝉的舞者节奏展开同人故事与战术解析。"}},
+    {"@type":"Question","name":"同人故事需要严格贴合游戏数值吗？","acceptedAnswer":{"@type":"Answer","text":"不要求逐项贴合数值，但关键节奏要经得起推敲，更看重何时现身、为何选择这片草丛这类判断。"}},
+    {"@type":"Question","name":"投稿有字数与题材限制吗？","acceptedAnswer":{"@type":"Answer","text":"建议单篇800至1500字，题材为潜行、对决、日常、群像四类。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && siteNav.classList.contains('open')){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var searchInput = document.getElementById('storySearch');
+  var chips = document.querySelectorAll('#storyChips .chip');
+  var cards = document.querySelectorAll('#storyList .article');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.textContent + ' ' + card.getAttribute('data-tags')).toLowerCase();
+      var matchCat = (currentFilter === 'all' || cat === currentFilter);
+      var matchKw = (!kw || text.indexOf(kw) !== -1);
+      var ok = matchCat && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var liked = btn.getAttribute('data-like') === '1';
+      var n = parseInt(countEl.textContent, 10);
+      if(liked){
+        countEl.textContent = n - 1;
+        btn.setAttribute('data-like','0');
+        btn.classList.remove('on');
+      } else {
+        countEl.textContent = n + 1;
+        btn.setAttribute('data-like','1');
+        btn.classList.add('on');
+        showToast('已点赞，感谢推荐');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalContent = document.getElementById('modalContent');
+  var modalClose = document.getElementById('modalClose');
+  var lastFocus = null;
+
+  function openModal(html){
+    modalContent.innerHTML = html;
+    mask.classList.add('show');
+    lastFocus = document.activeElement;
+    modalClose.focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    modalContent.innerHTML = '';
+    if(lastFocus) lastFocus.focus();
+  }
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+
+  var submitHTML = '<h3 id="modalTitle">同人投稿入口</h3>' +
+    '<p>请填写作品标题与内容摘要，编委会将在七个工作日内回复。建议单篇 800 至 1500 字。</p>' +
+    '<form id="submitForm">' +
+    '<label for="sf-title">作品标题</label><input id="sf-title" name="title" required placeholder="例如：草叶间的第四次呼吸">' +
+    '<label for="sf-cat">题材分类</label><input id="sf-cat" name="cat" placeholder="潜行 / 对决 / 日常 / 群像">' +
+    '<label for="sf-body">内容摘要</label><textarea id="sf-body" name="body" placeholder="描述草丛场景、人物与关键节奏"></textarea>' +
+    '<div style="margin-top:1.2rem;text-align:right"><button class="btn btn-primary" type="submit">提交稿件</button></div>' +
+    '</form>';
+
+  function bindSubmit(){
+    var form = document.getElementById('submitForm');
+    if(!form) return;
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var title = document.getElementById('sf-title').value.trim();
+      closeModal();
+      showToast('《' + (title || '未命名') + '》已提交，等待编委会审核');
+    });
+  }
+
+  function openSubmitModal(){
+    openModal(submitHTML);
+    bindSubmit();
+  }
+  document.getElementById('openSubmit').addEventListener('click', openSubmitModal);
+  document.getElementById('openSubmit2').addEventListener('click', openSubmitModal);
+  document.getElementById('footSubmit').addEventListener('click', openSubmitModal);
+
+  document.getElementById('openAuthor').addEventListener('click', function(){
+    openModal('<h3 id="modalTitle">编委会简介</h3>' +
+      '<p>草丛骑貂蝉编委会由三名同人写作者与两名战术编辑组成，负责稿件设定核对、节奏评估与合集编排。</p>' +
+      '<p>我们关注的不是字数，而是每一篇故事是否回答了同一个问题：为什么偏偏是这片草丛，为什么偏偏是这一刻现身。</p>' +
+      '<p>审稿周期约七个工作日，通过后会联系作者确认署名方式与创作说明。</p>');
+  });
+
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); },
+        function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  document.getElementById('footReport').addEventListener('click', function(){
+    openModal('<h3 id="modalTitle">内容反馈</h3>' +
+      '<p>如发现设定冲突、错别字或节奏描述有误，请简述问题所在，我们会在核实后更新。</p>' +
+      '<form id="reportForm">' +
+      '<label for="rf-item">问题位置</label><input id="rf-item" placeholder="例如：战术解析 · 进退节奏">' +
+      '<label for="rf-text">问题描述</label><textarea id="rf-text" placeholder="请尽量具体"></textarea>' +
+      '<div style="margin-top:1.2rem;text-align:right"><button class="btn btn-primary" type="submit">提交反馈</button></div>' +
+      '</form>');
+    var rf = document.getElementById('reportForm');
+    rf.addEventListener('submit', function(e){
+      e.preventDefault();
+      closeModal();
+      showToast('反馈已收到，感谢帮助我们完善内容');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航当前区域高亮 */
+  var sections = document.querySelectorAll('section[id]');
+  var navLinks = document.querySelectorAll('#siteNav a');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
